@@ -66,7 +66,9 @@ export default function App() {
           <p className="message">
             {countCounter > 0
               ? `${countCounter} days after today (  ${todayFormatted} ) the date will be ${futureDateFormatted}`
-              : `${countCounter} days before today (  ${todayFormatted} ) the date was ${pastDateFormatted}`}
+              : `${
+                  countCounter * -1
+                } days before today (  ${todayFormatted} ) the date was ${pastDateFormatted}`}
           </p>
         </div>
         <div className="reset">
