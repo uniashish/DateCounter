@@ -42,7 +42,7 @@ export default function App() {
 
   return (
     <>
-      <h1 className="main-heading">DATE CALCULATOR</h1>
+      <h1 className="main-heading">Ashish Bhatnagar</h1>
       <div className="main-container">
         <div className="step-box">
           <button className="step-button" onClick={handleStepIncrease}>
